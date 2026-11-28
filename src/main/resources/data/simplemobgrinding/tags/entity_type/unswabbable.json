@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ender_dragon",
+    "minecraft:wither",
+    "minecraft:warden",
+    "minecraft:elder_guardian",
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    {
+      "id": "#c:bosses",
+      "required": false
+    }
+  ]
+}
