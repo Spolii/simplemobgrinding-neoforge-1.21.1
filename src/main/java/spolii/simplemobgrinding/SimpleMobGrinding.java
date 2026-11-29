@@ -15,6 +15,7 @@ public class SimpleMobGrinding {
 
     public SimpleMobGrinding(IEventBus modEventBus, ModContainer modContainer) {
         ModDataComponents.register(modEventBus);
+        ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
         ModRecipes.register(modEventBus);
     }

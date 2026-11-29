@@ -2,6 +2,7 @@ package spolii.simplemobgrinding;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -26,6 +27,11 @@ public class ModItems {
     public static final DeferredItem<Item> MUTAGENIC_FEED = ITEMS.register("mutagenic_feed",
             () -> new MutagenicFeedItem(new Item.Properties().stacksTo(64)));
 
+    public static final DeferredItem<BlockItem> IRON_SPIKE_ITEM = ITEMS.register(
+        "iron_spike",
+        () -> new BlockItem(ModBlocks.IRON_SPIKE.get(), new Item.Properties())
+    );
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MAIN_TAB = CREATIVE_TABS.register("main",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("creativetab.simplemobgrinding.main"))
@@ -34,6 +40,7 @@ public class ModItems {
                         output.accept(MOB_SWAB.get());
                         output.accept(USED_MOB_SWAB.get());
                         output.accept(MUTAGENIC_FEED.get());
+                        output.accept(IRON_SPIKE_ITEM.get());
                     })
                     .build());
 
