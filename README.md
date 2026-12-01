@@ -1,25 +1,41 @@
+<div align="center">
 
-Installation information
-=======
+# Simple Mob Grinding
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+**A lightweight, vanilla-style mob grinding and automation mod for Minecraft NeoForge 1.21.1.**
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-42A5F5?style=flat-square)
+![NeoForge](https://img.shields.io/badge/NeoForge-21.1-42A5F5?style=flat-square)
+![Java](https://img.shields.io/badge/Java-21-42A5F5?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-42A5F5?style=flat-square)
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+</div>
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+<br />
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## About
+
+Simple Mob Grinding is a standalone NeoForge 1.21.1 mod inspired by classic mob-grinding mechanics, built around 16x16 pixel-art visuals and lean, modular blocks without heavy tech overhead.
+
+> [!NOTE]
+> Simple Mob Grinding is in active development (`v0.3.0`). Features and balance may change between updates.
+
+## What's Included
+
+- **Mob Swabs & Mutagenic Chicken Feed:** Capture mob essence and mutate chickens into spawn eggs.
+- **Iron Spike (`simplemobgrinding:iron_spike`):** Damage and grind mobs with custom block models, loot tables, and pickaxe mining tags.
+- **Mob Fan (`simplemobgrinding:mob_fan`):** Push entities along clear paths with redstone control, animated blades, and airflow particles.
+
+## Requirements
+
+- Minecraft **1.21.1**
+- **NeoForge** for 1.21.1
+- **Java 21** (for building or running development tasks)
+
+## Building from Source
+
+Clone the repository:
+
+```powershell
+git clone [https://github.com/Spolii/simplemobgrinding-neoforge-1.21.1.git](https://github.com/Spolii/simplemobgrinding-neoforge-1.21.1.git)
+cd simplemobgrinding-neoforge-1.21.1
