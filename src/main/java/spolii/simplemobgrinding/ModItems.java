@@ -32,6 +32,11 @@ public class ModItems {
         () -> new BlockItem(ModBlocks.IRON_SPIKE.get(), new Item.Properties())
     );
 
+    public static final DeferredItem<BlockItem> MOB_FAN_ITEM = ITEMS.register(
+        "mob_fan",
+        () -> new BlockItem(ModBlocks.MOB_FAN.get(), new Item.Properties())
+    );
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MAIN_TAB = CREATIVE_TABS.register("main",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("creativetab.simplemobgrinding.main"))
@@ -41,6 +46,7 @@ public class ModItems {
                         output.accept(USED_MOB_SWAB.get());
                         output.accept(MUTAGENIC_FEED.get());
                         output.accept(IRON_SPIKE_ITEM.get());
+                        output.accept(MOB_FAN_ITEM.get());
                     })
                     .build());
 

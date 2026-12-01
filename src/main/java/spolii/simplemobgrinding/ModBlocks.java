@@ -5,6 +5,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import spolii.simplemobgrinding.block.MobFanBlock;
 import spolii.simplemobgrinding.block.SpikeBlock;
 
 public class ModBlocks {
@@ -22,6 +23,16 @@ public class ModBlocks {
                     4.0F,
                     10
             )
+    );
+
+    public static final DeferredBlock<MobFanBlock> MOB_FAN = BLOCKS.register(
+        "mob_fan",
+        () -> new MobFanBlock(
+                BlockBehaviour.Properties.of()
+                        .strength(3.0F, 6.0F)
+                        .sound(SoundType.METAL)
+                        .requiresCorrectToolForDrops()
+        )
     );
 
     public static void register(IEventBus eventBus) {

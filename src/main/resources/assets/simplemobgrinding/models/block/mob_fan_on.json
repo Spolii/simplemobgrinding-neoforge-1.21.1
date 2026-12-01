@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "simplemobgrinding:block/fan_sides",
+    "north": "simplemobgrinding:block/fan_front_on",
+    "south": "simplemobgrinding:block/fan_top_bottom",
+    "east": "simplemobgrinding:block/fan_sides",
+    "west": "simplemobgrinding:block/fan_sides",
+    "up": "simplemobgrinding:block/fan_top_bottom",
+    "down": "simplemobgrinding:block/fan_top_bottom"
+  }
+}

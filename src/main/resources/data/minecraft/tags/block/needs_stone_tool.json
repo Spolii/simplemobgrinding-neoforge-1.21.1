@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "simplemobgrinding:iron_spike"
+    "simplemobgrinding:iron_spike",
+    "simplemobgrinding:mob_fan"
   ]
 }
