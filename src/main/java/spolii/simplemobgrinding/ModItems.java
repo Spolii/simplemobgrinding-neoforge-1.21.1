@@ -23,18 +23,23 @@ public class ModItems {
 
     public static final DeferredItem<Item> USED_MOB_SWAB = ITEMS.register("used_mob_swab",
             () -> new UsedMobSwabItem(new Item.Properties().stacksTo(1)));
-    
+
     public static final DeferredItem<Item> MUTAGENIC_FEED = ITEMS.register("mutagenic_feed",
             () -> new MutagenicFeedItem(new Item.Properties().stacksTo(64)));
 
     public static final DeferredItem<BlockItem> IRON_SPIKE_ITEM = ITEMS.register(
-        "iron_spike",
-        () -> new BlockItem(ModBlocks.IRON_SPIKE.get(), new Item.Properties())
+            "iron_spike",
+            () -> new BlockItem(ModBlocks.IRON_SPIKE.get(), new Item.Properties())
     );
 
     public static final DeferredItem<BlockItem> MOB_FAN_ITEM = ITEMS.register(
-        "mob_fan",
-        () -> new BlockItem(ModBlocks.MOB_FAN.get(), new Item.Properties())
+            "mob_fan",
+            () -> new BlockItem(ModBlocks.MOB_FAN.get(), new Item.Properties())
+    );
+
+    public static final DeferredItem<BlockItem> XP_BLOCK_ITEM = ITEMS.register(
+            "xp_block",
+            () -> new BlockItem(ModBlocks.XP_BLOCK.get(), new Item.Properties())
     );
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MAIN_TAB = CREATIVE_TABS.register("main",
@@ -47,6 +52,7 @@ public class ModItems {
                         output.accept(MUTAGENIC_FEED.get());
                         output.accept(IRON_SPIKE_ITEM.get());
                         output.accept(MOB_FAN_ITEM.get());
+                        output.accept(XP_BLOCK_ITEM.get());
                     })
                     .build());
 
