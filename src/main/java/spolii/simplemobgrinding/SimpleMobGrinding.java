@@ -19,6 +19,7 @@ public class SimpleMobGrinding {
         ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
         ModRecipes.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
         ChickenMutationHandler.ATTACHMENTS.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(ChickenMutationHandler.class);

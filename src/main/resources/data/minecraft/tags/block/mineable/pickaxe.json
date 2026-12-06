@@ -3,6 +3,7 @@
   "values": [
     "simplemobgrinding:iron_spike",
     "simplemobgrinding:mob_fan",
-    "simplemobgrinding:xp_block"
+    "simplemobgrinding:xp_block",
+    "simplemobgrinding:xp_collector"
   ]
 }

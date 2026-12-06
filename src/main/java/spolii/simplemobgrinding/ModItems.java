@@ -42,6 +42,11 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.XP_BLOCK.get(), new Item.Properties())
     );
 
+    public static final DeferredItem<BlockItem> XP_COLLECTOR_ITEM = ITEMS.register(
+        "xp_collector",
+        () -> new BlockItem(ModBlocks.XP_COLLECTOR.get(), new Item.Properties())
+    );
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MAIN_TAB = CREATIVE_TABS.register("main",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("creativetab.simplemobgrinding.main"))
@@ -53,6 +58,7 @@ public class ModItems {
                         output.accept(IRON_SPIKE_ITEM.get());
                         output.accept(MOB_FAN_ITEM.get());
                         output.accept(XP_BLOCK_ITEM.get());
+                        output.accept(XP_COLLECTOR_ITEM.get());
                     })
                     .build());
 

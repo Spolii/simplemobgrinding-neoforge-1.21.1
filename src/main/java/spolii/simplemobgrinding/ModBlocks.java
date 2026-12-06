@@ -8,6 +8,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import spolii.simplemobgrinding.block.MobFanBlock;
 import spolii.simplemobgrinding.block.SpikeBlock;
 import spolii.simplemobgrinding.block.XpBlock;
+import spolii.simplemobgrinding.block.XpCollectorBlock;
 import net.minecraft.world.level.material.PushReaction;
 
 public class ModBlocks {
@@ -41,6 +42,15 @@ public class ModBlocks {
                                                         .noLootTable()
                                                         .pushReaction(PushReaction.DESTROY),
                                         50));
+
+        public static final DeferredBlock<XpCollectorBlock> XP_COLLECTOR = BLOCKS.register(
+                        "xp_collector",
+                        () -> new XpCollectorBlock(
+                                        BlockBehaviour.Properties.of()
+                                                        .strength(3.5F, 50.0F)
+                                                        .sound(SoundType.STONE)
+                                                        .requiresCorrectToolForDrops()
+                                                        .noOcclusion()));
 
         public static void register(IEventBus eventBus) {
                 BLOCKS.register(eventBus);

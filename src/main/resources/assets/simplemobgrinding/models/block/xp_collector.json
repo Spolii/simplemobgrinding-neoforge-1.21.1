@@ -1,0 +1,52 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "simplemobgrinding:block/xp_collector_obsidian",
+		"4": "simplemobgrinding:block/xp_collector_side",
+		"5": "simplemobgrinding:block/xp_collector_top",
+		"6": "simplemobgrinding:block/xp_collector_output",
+		"7": "simplemobgrinding:block/xp_collector_obsidian"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 2],
+			"to": [14, 1, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 2]},
+			"faces": {
+				"north": {"uv": [2, 7, 14, 8], "texture": "#7"},
+				"east": {"uv": [2, 7, 14, 8], "texture": "#7"},
+				"south": {"uv": [2, 7, 14, 8], "texture": "#7"},
+				"west": {"uv": [2, 7, 14, 8], "texture": "#7"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#7"},
+				"down": {"uv": [2, 2, 14, 14], "texture": "#6", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 1, 6],
+			"to": [10, 3, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 2]},
+			"faces": {
+				"north": {"uv": [6, 7, 10, 9], "texture": "#7"},
+				"east": {"uv": [6, 7, 10, 9], "texture": "#7"},
+				"south": {"uv": [6, 7, 10, 9], "texture": "#7"},
+				"west": {"uv": [6, 7, 10, 9], "texture": "#7"},
+				"up": {"uv": [6, 6, 10, 10], "texture": "#7"},
+				"down": {"uv": [6, 6, 10, 10], "texture": "#7"}
+			}
+		},
+		{
+			"from": [5, 3, 5],
+			"to": [11, 11, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 4, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 8], "texture": "#4"},
+				"east": {"uv": [0, 0, 6, 8], "texture": "#4"},
+				"south": {"uv": [0, 0, 6, 8], "texture": "#4"},
+				"west": {"uv": [0, 0, 6, 8], "texture": "#4"},
+				"up": {"uv": [0, 0, 6, 6], "texture": "#5"},
+				"down": {"uv": [0, 0, 6, 6], "texture": "#7"}
+			}
+		}
+	]
+}
